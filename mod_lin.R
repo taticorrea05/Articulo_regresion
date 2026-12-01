@@ -29,10 +29,6 @@ summary(modelo_hr)
 coef(modelo_vo2)
 coef(modelo_hr)
 
-# Coeficientes de los modelos
-coef(modelo_vo2)
-coef(modelo_hr)
-
 # Intervalos de confianza
 
 confint(modelo_vo2)
@@ -144,6 +140,3 @@ par(mfrow = c(1, 1))
 summary(modelo_vo2)$r.squared
 summary(modelo_hr)$r.squared
 
-# Coeficientes de determinacion
-summary(modelo_vo2)$r.squared
-summary(modelo_hr)$r.squared
