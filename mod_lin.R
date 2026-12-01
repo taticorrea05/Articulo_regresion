@@ -25,6 +25,10 @@ summary(modelo_vo2)
 modelo_hr <- lm(hr_hrvt ~ hr_gas)
 summary(modelo_hr)
 
+# Coeficientes de los modelos
+coef(modelo_vo2)
+coef(modelo_hr)
+
 # Intervalos de confianza
 
 confint(modelo_vo2)
@@ -131,3 +135,7 @@ abline(h = inferior_hr, lty = 2)
 abline(h = superior_hr, lty = 2)
 
 par(mfrow = c(1, 1))
+
+# Coeficientes de determinacion
+summary(modelo_vo2)$r.squared
+summary(modelo_hr)$r.squared
