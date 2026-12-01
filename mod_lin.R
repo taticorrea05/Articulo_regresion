@@ -1,4 +1,4 @@
-# Modelos de regresion lineal
+## Modelos de regresion lineal
 
 library(readxl)
 
